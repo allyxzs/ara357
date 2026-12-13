@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <rect width="360" height="360" fill="#fbf8ef"/>
+  <path d="M19 0V360M38 0V360M57 0V360M76 0V360M95 0V360M114 0V360M133 0V360M152 0V360M171 0V360M190 0V360M209 0V360M228 0V360M247 0V360M266 0V360M285 0V360M304 0V360M323 0V360M342 0V360M0 19H360M0 38H360M0 57H360M0 76H360M0 95H360M0 114H360M0 133H360M0 152H360M0 171H360M0 190H360M0 209H360M0 228H360M0 247H360M0 266H360M0 285H360M0 304H360M0 323H360M0 342H360" stroke="#c9d8e8" stroke-width="1"/>
+  <line x1="48" y1="0" x2="48" y2="360" stroke="#d98c8c" stroke-width="1.5"/>
+  <text x="196" y="66" fill="#1d3557" font-family="monospace" font-size="19" text-anchor="middle">1</text>
+  <text x="196" y="100" fill="#1d3557" font-family="monospace" font-size="19" text-anchor="middle">1&#160;&#160;1</text>
+  <text x="196" y="134" fill="#1d3557" font-family="monospace" font-size="19" text-anchor="middle">1&#160;&#160;2&#160;&#160;1</text>
+  <text x="196" y="168" fill="#1d3557" font-family="monospace" font-size="19" text-anchor="middle">1&#160;&#160;3&#160;&#160;3&#160;&#160;1</text>
+  <text x="196" y="202" fill="#1d3557" font-family="monospace" font-size="19" text-anchor="middle">1&#160;&#160;4&#160;&#160;6&#160;&#160;4&#160;&#160;1</text>
+  <text x="196" y="236" fill="#b23a2e" font-family="monospace" font-size="19" text-anchor="middle">1&#160;&#160;5&#160;&#160;10&#160;&#160;10&#160;&#160;5&#160;&#160;1</text>
+  <text x="196" y="302" fill="#1d3557" font-family="Georgia, serif" font-size="36" text-anchor="middle">ARA 357</text>
+  <text x="196" y="330" fill="#b23a2e" font-family="Georgia, serif" font-size="15" font-style="italic" text-anchor="middle">contar sem enumerar</text>
+</svg>
