@@ -1,0 +1,27 @@
+#!/bin/sh
+# Lançador do ARA 357 — Combinatória enumerativa em Awk.
+# Exige gawk (GNU Awk) com --bignum para inteiros exatos.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+GAWK_BIN="${GAWK:-gawk}"
+if ! command -v "$GAWK_BIN" >/dev/null 2>&1; then
+  echo "Erro: gawk não encontrado (procurei \$GAWK e PATH)." >&2
+  echo "Instale com: sudo apt-get install -y gawk" >&2
+  exit 1
+fi
+# LC_ALL=C: bytes determinísticos (UTF-8 passa intacto) e length()
+# contando bytes, como o Content-Length do servidor precisa.
+export LC_ALL=C
+FONTES="-f $DIR/src/combinatoria.awk -f $DIR/src/svg.awk -f $DIR/src/demo.awk -f $DIR/src/web.awk -f $DIR/src/main.awk"
+if [ "$1" = "serve" ]; then
+  PORTA=3570
+  if [ "$2" = "--port" ] && [ -n "$3" ]; then
+    PORTA="$3"
+  elif [ -n "$2" ]; then
+    echo "Uso: ./bin/ara357 serve [--port 3570]" >&2
+    exit 1
+  fi
+  # O socket do gawk só escuta em 0.0.0.0; o ouvinte Perl (mínimo)
+  # prende a porta ao 127.0.0.1 e entrega cada conexão ao Awk.
+  exec perl "$DIR/tools/ouvinte.pl" "$PORTA" "$GAWK_BIN" $FONTES
+fi
+exec "$GAWK_BIN" --bignum $FONTES -- "$@"
